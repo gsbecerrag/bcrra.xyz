@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>bcrra · Construimos lo que funciona. Financiamos lo que importa.</title>
+<meta name="description" content="bcrra, fundado por Galo Becerra. Productos que se sostienen solos y proyectos de impacto social que esas ganancias financian. Hacer, no prometer.">
+<meta property="og:title" content="bcrra · Build what works. Fund what matters.">
+<meta property="og:description" content="Founded by Galo Becerra. Products that pay their own way, funding social impact in Ecuador and beyond. Deliver, don't promise.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#FAF6F1">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* VOICE  calm confidence; a world you enter
+   IDEA   one Andean valley split by a river: Fund what matters on the left bank, Build what works on the right; projects open into pencil drawings
+   COLOUR mostly warm whites, a light touch of peach, sage and sand; one soft clay; graphite pencil
+   TYPE   Inter Tight 400/500 headlines, Inter text */
+:root{color-scheme:light;--ink:#2E2A26;--soft:#6B625A;--clay:#A4644D;--cream:#FAF6F1;--card:rgba(251,248,244,.93);--line:rgba(46,42,38,.12);--pen:#4E443C}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;color:var(--ink)}
+body{font:16px/1.6 Inter,system-ui,sans-serif;background:linear-gradient(180deg,#F4E7DE 0%,#F8F0E9 42%,#FBF8F4 100%) fixed;overflow-x:clip}
+html[lang=es] .en,html[lang=en] .es{display:none}
+h1,h2,h3{font-family:"Inter Tight",Inter,sans-serif;font-weight:500;letter-spacing:-.03em;line-height:1.04;margin:0;text-wrap:balance}
+h1{font-size:clamp(40px,5.4vw,80px);font-weight:400}
+h2{font-size:clamp(26px,2.6vw,36px)}
+.big{font-size:clamp(32px,3.8vw,54px);font-weight:400}
+p{margin:0}
+a{color:inherit}
+#stage{position:fixed;inset:0;width:100%;height:100%;display:block}
+.veil{position:fixed;inset:0;background:var(--cream);opacity:0;pointer-events:none}
+.labels{position:fixed;inset:0;pointer-events:none}
+.lb{position:absolute;transform:translate(-50%,-140%);font:500 12.5px Inter,sans-serif;background:rgba(251,248,244,.88);border:1px solid var(--line);padding:2px 9px 2px 7px;border-radius:999px;white-space:nowrap;opacity:0;transition:opacity .4s;display:flex;gap:6px;align-items:center}
+.lb i{width:7px;height:7px;border-radius:50%;display:block}
+.lb.side{font:400 clamp(16px,1.6vw,22px) "Inter Tight",sans-serif;letter-spacing:-.02em;background:none;border:0;padding:0;transform:translate(-50%,-50%);display:block;text-align:center}
+.lb.side small{font:400 12px Inter,sans-serif;color:var(--soft);display:block;letter-spacing:0}
+.lb.on{opacity:1}
+.draw{position:fixed;inset:0;display:flex;align-items:center;padding:0 max(4vw,16px);opacity:0;pointer-events:none}
+.draw svg{width:min(56vw,760px);height:auto;max-height:80vh}
+.d{fill:none;stroke:var(--pen);stroke-width:1.3;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:1}
+.thin{stroke-width:.8;opacity:.6}
+.accent{stroke:var(--clay)}
+.dash{fill:none;stroke:var(--clay);stroke-width:1.2;stroke-dasharray:5 6;opacity:0}
+.dl{font:400 12.5px Inter,sans-serif;fill:var(--soft);opacity:0}
+.dl.stp{font-size:14px;fill:var(--ink)}
+.top{position:fixed;top:0;left:0;right:0;display:flex;align-items:center;gap:20px;padding:12px max(4vw,16px);z-index:5;background:linear-gradient(180deg,rgba(250,246,241,.94) 0,rgba(250,246,241,.86) 70%,rgba(250,246,241,0) 100%);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.logo{font:500 24px "Inter Tight",sans-serif;letter-spacing:-.03em;text-decoration:none}
+.logo span{color:var(--soft)}
+.tag{font-size:13px;color:var(--soft);border-left:1px solid var(--line);padding-left:14px}
+nav{margin-left:auto;display:flex;gap:4px}
+nav a{font-size:14px;color:var(--soft);text-decoration:none;padding:8px 10px;border-radius:999px}
+nav a:hover{color:var(--ink);background:rgba(251,248,244,.7)}
+.lang{display:flex;border:1px solid var(--line);border-radius:999px;padding:3px;background:rgba(251,248,244,.6)}
+.lang button{font:500 14px Inter,sans-serif;border:0;background:none;color:var(--soft);border-radius:999px;min-width:44px;min-height:34px;cursor:pointer}
+.lang button[aria-pressed=true]{background:var(--ink);color:var(--cream)}
+button:focus-visible,a:focus-visible{outline:2px solid var(--clay);outline-offset:2px}
+main{position:relative;z-index:2}
+.sec{min-height:100vh;display:flex;align-items:center;padding:96px max(4vw,16px)}
+.hero{align-items:flex-start;padding-top:max(16vh,104px)}
+.hero .copy{max-width:720px;position:relative}
+.hero .copy::before{content:"";position:absolute;inset:-60px -80px -60px -120px;background:radial-gradient(closest-side,rgba(251,248,244,.85),rgba(251,248,244,0));z-index:-1}
+.promise{font:400 clamp(20px,2vw,26px) "Inter Tight",sans-serif;letter-spacing:-.02em;color:var(--clay);margin-top:18px}
+.lead{font-size:17px;color:var(--soft);margin-top:14px;max-width:32em}
+.cue{position:absolute;bottom:28px;left:max(4vw,16px);font-size:13px;color:var(--soft);display:flex;gap:10px;align-items:center}
+.cue i{width:1px;height:36px;background:var(--ink);opacity:.4;display:block}
+.hero{position:relative}
+.travel{justify-content:center}
+.travel p{font:400 clamp(22px,2.4vw,30px) "Inter Tight",sans-serif;letter-spacing:-.02em;background:rgba(251,248,244,.8);padding:10px 22px;border-radius:999px;text-align:center}
+.step{justify-content:flex-end}
+.step.left{justify-content:flex-start}
+.card{width:min(420px,100%);background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px 28px}
+.card.wide{width:min(560px,100%)}
+.card small,.kick{display:block;font-size:13px;color:var(--clay);font-weight:500;margin-bottom:10px}
+.card p{margin-top:12px;color:#4a433c}
+.card .meta{font-size:13px;color:var(--soft);margin-top:14px}
+.list{list-style:none;margin:16px 0 0;padding:0}
+.list li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 14px;border-top:1px solid var(--line);padding:9px 0}
+.list b{font-weight:500}
+.list .what{grid-column:1;font-size:14px;color:var(--soft)}
+.list .st{grid-column:2;grid-row:1 / span 2;align-self:center;font-size:12px;color:var(--soft);border:1px solid var(--line);border-radius:999px;padding:2px 9px;white-space:nowrap}
+.list .st.live{color:#4E5E3C;border-color:rgba(94,122,74,.35);background:rgba(180,192,154,.18)}
+.pill{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:8px;vertical-align:middle}
+.person{background:linear-gradient(180deg,rgba(250,246,241,0) 0,#FAF6F1 34vh,#FAF6F1 100%)}
+.person.found{background:linear-gradient(180deg,#FAF6F1 0,#FAF6F1 62%,rgba(250,246,241,0) 100%);padding-bottom:30vh}
+.person .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:min(6vw,72px);align-items:center;width:min(1100px,100%);margin:0 auto}
+.portrait{width:100%;max-width:440px;height:auto;display:block;justify-self:center}
+.prose p{margin-top:14px;color:#4a433c;max-width:34em}
+.facts{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px 28px;margin-top:26px;border-top:1px solid var(--line);padding-top:20px}
+.facts h3{font-size:15px;font-weight:500;letter-spacing:-.01em;margin-bottom:6px}
+.facts ul{list-style:none;margin:0;padding:0;font-size:14px;color:var(--soft)}
+.facts li{padding:2px 0}
+.person.found .wrap{display:block;width:min(900px,100%);margin:0 auto}
+.roles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:28px}
+.roles div{border:1px solid var(--line);border-radius:16px;padding:16px;background:rgba(251,248,244,.7);font:400 18px "Inter Tight",sans-serif;letter-spacing:-.02em}
+.roles span{display:block;font:400 13px Inter,sans-serif;color:var(--soft);margin-top:4px;letter-spacing:0}
+.giving{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;margin-top:16px}
+.giving div{border-top:1px solid var(--line);padding-top:14px;color:#4a433c}
+.giving b{display:block;font:400 28px "Inter Tight",sans-serif;letter-spacing:-.02em;color:var(--ink)}
+.contact{flex-direction:column;align-items:flex-start;justify-content:center;gap:18px}
+.contact .copy{position:relative;max-width:760px}
+.contact .copy::before{content:"";position:absolute;inset:-60px -80px -60px -120px;background:radial-gradient(closest-side,rgba(251,248,244,.88),rgba(251,248,244,0));z-index:-1}
+.links{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.links a{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:999px;border:1px solid var(--line);background:var(--card);text-decoration:none;font-weight:500}
+.links a.main{background:var(--ink);color:var(--cream);border-color:var(--ink)}
+footer{position:relative;z-index:2;padding:22px max(4vw,16px) 28px;font-size:13px;color:var(--soft);display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between;background:rgba(250,246,241,.9);border-top:1px solid var(--line)}
+.nogl #stage,.nogl .labels{display:none}
+@media(max-width:900px){nav{display:none}.lang{margin-left:auto}.person .wrap{grid-template-columns:minmax(0,1fr)}.portrait{max-width:300px}.roles{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:720px){.tag{display:none}.draw{align-items:flex-start;padding-top:80px;justify-content:center}.draw svg{width:100%;max-height:46vh}.step,.step.left{align-items:flex-end;padding-bottom:56px;justify-content:center}.step.tall{align-items:center}.dl{font-size:18px}.dl.stp{font-size:16px}.lb.side{display:none}.draw svg{max-height:38vh}.draw{padding-top:68px}.card{padding:20px}.facts,.giving{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<canvas id="stage" aria-hidden="true"></canvas>
+<div class="labels" id="labels" aria-hidden="true"></div>
+<div class="veil" id="veil"></div>
+<div class="draw" id="drawA" aria-hidden="true">
+<svg viewBox="0 0 720 560">
+  <!-- s1: the tower that failed -->
+  <g id="a1">
+    <path class="d" pathLength="1" d="M40 470C140 466 200 478 260 470L282 482L300 464C380 470 520 462 690 470"/>
+    <path class="d thin" pathLength="1" d="M282 482L296 500L290 520M300 464L318 476"/>
+    <path class="d" pathLength="1" d="M120 470L150 230L180 470M128 410H172M136 350H164M143 290H157M128 410L164 350M172 410L136 350M136 350L157 290M164 350L143 290"/>
+    <path class="d" pathLength="1" d="M150 230V200"/>
+    <path class="d thin" pathLength="1" d="M128 196C120 206 120 222 128 232M172 196C180 206 180 222 172 232M114 186C100 204 100 224 114 242M186 186C200 204 200 224 186 242"/>
+    <path class="d accent" pathLength="1" d="M100 180L200 250M200 180L100 250"/>
+    <text class="dl" x="96" y="536"><tspan class="es">sin señal celular</tspan><tspan class="en">no cell signal</tspan></text>
+  </g>
+  <!-- s2: unquake.me unit -->
+  <g id="a2">
+    <path class="d" pathLength="1" d="M300 380L420 410L500 380L380 352Z M300 380V450L420 482V410 M420 482L500 452V380"/>
+    <path class="d thin" pathLength="1" d="M318 398L318 440L350 448L350 406Z M362 409V452L394 460V417Z"/>
+    <path class="d thin" pathLength="1" d="M326 398V392H342V402 M370 409V403H386V413"/>
+    <path class="d" pathLength="1" d="M470 386V170"/>
+    <path class="d" pathLength="1" d="M462 170A8 8 0 1 0 478 170A8 8 0 1 0 462 170"/>
+    <path class="d accent" pathLength="1" d="M448 152C436 164 436 180 448 192M492 152C504 164 504 180 492 192M432 138C412 158 412 186 432 206M508 138C528 158 528 186 508 206"/>
+    <path class="d thin" pathLength="1" d="M300 500H500M300 494V506M500 494V506"/>
+    <path class="d thin" pathLength="1" d="M330 430L250 330 M490 300L560 270"/>
+    <text class="dl" x="186" y="322"><tspan class="es">baterías</tspan><tspan class="en">batteries</tspan></text>
+    <text class="dl" x="566" y="268"><tspan class="es">punto Wi-Fi</tspan><tspan class="en">Wi-Fi hotspot</tspan></text>
+    <text class="dl" x="346" y="526"><tspan class="es">plataforma de emergencia</tspan><tspan class="en">emergency platform</tspan></text>
+  </g>
+  <!-- s3: mesh -->
+  <g id="a3">
+    <path class="d" pathLength="1" d="M90 120h40v24h-40z M120 120V84 M540 70h40v24h-40z M570 70V34 M600 300h40v24h-40z M630 300V264 M60 300h40v24h-40z M90 300V264"/>
+    <path class="dash" d="M120 84L470 170 M570 34L470 170 M630 264L470 170 M90 264L120 84 M120 84L570 34 M570 34L630 264 M90 264L300 380"/>
+    <text class="dl" x="76" y="168"><tspan class="es">cada unidad habla con las demás</tspan><tspan class="en">every unit talks to the others</tspan></text>
+  </g>
+  <!-- s4: 911 -->
+  <g id="a4">
+    <path class="d" pathLength="1" d="M560 470V390H690V470 M548 390L625 350L702 390 M612 470V436H638V470 M625 372V402 M612 387H638"/>
+    <path class="dash" id="l911" d="M630 324C640 340 640 350 625 350"/>
+    <text class="dl" x="584" y="500"><tspan class="es">911 y emergencias</tspan><tspan class="en">911 and emergency services</tspan></text>
+  </g>
+  <!-- s5: award stamp -->
+  <g id="a5">
+    <path class="d accent" pathLength="1" d="M210 120A92 92 0 1 0 394 120A92 92 0 1 0 210 120"/>
+    <path class="d accent thin" pathLength="1" d="M222 120A80 80 0 1 0 382 120A80 80 0 1 0 222 120"/>
+    <text class="dl stp" x="302" y="112" text-anchor="middle">NASA Space Apps</text>
+    <text class="dl stp" x="302" y="134" text-anchor="middle"><tspan class="es">2016 · ganador local</tspan><tspan class="en">2016 · local winner</tspan></text>
+  </g>
+</svg>
+
+</div>
+<div class="draw" id="drawB" aria-hidden="true">
+<svg viewBox="0 0 720 560">
+  <!-- b1: a village far from the city -->
+  <g id="b1">
+    <path class="d" pathLength="1" d="M30 470C160 464 260 476 380 468C500 462 600 474 700 468"/>
+    <path class="d thin" pathLength="1" d="M60 468V430L84 412L108 430V468M72 468V448H96V468 M124 466V438L144 424L164 438V466 M590 470V436L614 418L638 436V470M602 470V452H626V470"/>
+    <path class="d thin" pathLength="1" d="M180 300C220 250 260 260 300 220C340 250 380 240 420 200C470 240 520 230 560 270C600 250 640 270 690 300"/>
+    <text class="dl" x="40" y="512"><tspan class="es">lejos de la ciudad</tspan><tspan class="en">far from the city</tspan></text>
+  </g>
+  <!-- b2: the orb and its laser -->
+  <g id="b2">
+    <path class="d" pathLength="1" d="M310 190A90 90 0 1 0 490 190A90 90 0 1 0 310 190"/>
+    <path class="d thin" pathLength="1" d="M310 190C350 214 450 214 490 190M318 154C356 172 444 172 482 154M400 100C380 140 380 240 400 280"/>
+    <path class="d" pathLength="1" d="M372 276L356 300H444L428 276"/>
+    <path class="d accent" pathLength="1" d="M400 300V468"/>
+    <path class="d thin" pathLength="1" d="M520 300H540M520 468H540M530 300V468M524 312L530 300L536 312M524 456L530 468L536 456"/>
+    <text class="dl" x="552" y="390"><tspan class="es">láser: talla</tspan><tspan class="en">laser: height</tspan></text>
+  </g>
+  <!-- b3: weight and wrist -->
+  <g id="b3">
+    <path class="d" pathLength="1" d="M318 216C304 216 296 200 300 186L314 170"/>
+    <path class="d" pathLength="1" d="M330 468V454H470V468M342 454V446H458V454"/>
+    <path class="d thin" pathLength="1" d="M190 330C190 316 236 316 236 330C236 344 190 344 190 330M196 330H230M204 324V336M214 324V336M224 324V336"/>
+    <path class="d thin" pathLength="1" d="M300 196L250 214 M344 450L260 420 M236 330L300 300"/>
+    <text class="dl" x="150" y="210"><tspan class="es">compuerta lateral</tspan><tspan class="en">side door</tspan></text>
+    <text class="dl" x="186" y="414"><tspan class="es">balanza: peso</tspan><tspan class="en">scale: weight</tspan></text>
+    <text class="dl" x="150" y="370"><tspan class="es">cinta de muñeca</tspan><tspan class="en">wrist tape</tspan></text>
+  </g>
+  <!-- b4: data to doctors -->
+  <g id="b4">
+    <path class="d" pathLength="1" d="M580 150V80H690V150 M570 80L635 46L700 80 M624 132V100H646V132 M635 104V128 M623 116H647"/>
+    <path class="dash" d="M488 168C520 150 548 130 576 118"/>
+    <text class="dl" x="566" y="178"><tspan class="es">datos a médicos</tspan><tspan class="en">data to doctors</tspan></text>
+  </g>
+  <!-- b5: award stamp -->
+  <g id="b5">
+    <path class="d accent" pathLength="1" d="M48 96A92 92 0 1 0 232 96A92 92 0 1 0 48 96"/>
+    <path class="d accent thin" pathLength="1" d="M60 96A80 80 0 1 0 220 96A80 80 0 1 0 60 96"/>
+    <text class="dl stp" x="140" y="88" text-anchor="middle">Singularity University</text>
+    <text class="dl stp" x="140" y="110" text-anchor="middle"><tspan class="es">Ecuador · finalista</tspan><tspan class="en">Ecuador · finalist</tspan></text>
+  </g>
+</svg>
+
+</div>
+<header class="top">
+  <a class="logo" href="#inicio">bcrra<span>.xyz</span></a>
+  <div class="tag"><span class="es">Fundado por Galo Becerra</span><span class="en">Founded by Galo Becerra</span></div>
+  <nav aria-label="Secciones"><a href="#proyectos"><span class="es">Proyectos</span><span class="en">Projects</span></a><a href="#productos"><span class="es">Productos</span><span class="en">Products</span></a><a href="#por-que"><span class="es">Por qué</span><span class="en">Why</span></a><a href="#galo">Galo</a><a href="#contacto"><span class="es">Contacto</span><span class="en">Contact</span></a></nav>
+  <div class="lang" role="group" aria-label="Idioma / Language"><button id="l-es" type="button" aria-pressed="true">ES</button><button id="l-en" type="button" aria-pressed="false">EN</button></div>
+</header>
+<main>
+  <!-- 0 -->
+  <section class="sec hero" id="inicio">
+    <div class="copy">
+      <h1><span class="es">Construimos lo que funciona. Financiamos lo que importa.</span><span class="en">Build what works. Fund what matters.</span></h1>
+      <p class="promise"><span class="es">Hacer, no prometer.</span><span class="en">Deliver, don't promise.</span></p>
+      <p class="lead"><span class="es">Un valle con dos orillas: productos que se sostienen solos, y proyectos de impacto que esas ganancias financian para que ningún niño en Ecuador pase hambre ni se quede sin una gran educación.</span><span class="en">One valley, two banks: products that pay their own way, and impact projects those profits fund so no child in Ecuador goes hungry or without a great education.</span></p>
+    </div>
+    <p class="cue"><i></i><span class="es">Desliza para recorrer el valle</span><span class="en">Scroll to travel the valley</span></p>
+  </section>
+  <!-- 1 -->
+  <section class="sec travel" id="proyectos"><p><span class="es">Orilla izquierda, primera parada: unquake.me</span><span class="en">Left bank, first stop: unquake.me</span></p></section>
+  <!-- 2-6 unquake.me -->
+  <section class="sec step"><div class="card"><small><span class="es">16 de abril de 2016</span><span class="en">16 April 2016</span></small><h2><span class="es">Manabí se queda sin señal.</span><span class="en">Manabí loses its signal.</span></h2><p><span class="es">Un terremoto golpea la costa de Ecuador. Las redes celulares y el Wi-Fi caen justo cuando la gente más necesita pedir ayuda.</span><span class="en">An earthquake hits Ecuador's coast. Cellular networks and Wi-Fi go down exactly when people most need to call for help.</span></p></div></section>
+  <section class="sec step"><div class="card"><small><span class="es">La idea</span><span class="en">The idea</span></small><h2><span class="es">Una red que se lleva en una caja.</span><span class="en">A network you carry in a box.</span></h2><p><span class="es">Unidades a batería que se despliegan en la zona, abren puntos Wi-Fi y corren una plataforma de emergencia en el mismo equipo.</span><span class="en">Battery-powered units deployed in the area open Wi-Fi hotspots and run an emergency platform on the same hardware.</span></p></div></section>
+  <section class="sec step"><div class="card"><small><span class="es">Malla</span><span class="en">Mesh</span></small><h2><span class="es">Cada unidad habla con las demás.</span><span class="en">Every unit talks to the others.</span></h2><p><span class="es">Juntas forman una malla que no depende de la red regular ni de la cobertura celular.</span><span class="en">Together they form a mesh that depends on neither the regular network nor cellular coverage.</span></p></div></section>
+  <section class="sec step"><div class="card"><small><span class="es">Conexión</span><span class="en">Connection</span></small><h2><span class="es">Directo al 911.</span><span class="en">Straight to 911.</span></h2><p><span class="es">La malla conecta a las personas con el 911, los centros de emergencia y los equipos de respuesta.</span><span class="en">The mesh connects people to 911, emergency centres and response teams.</span></p></div></section>
+  <section class="sec step"><div class="card"><small><span class="es">Resultado</span><span class="en">Result</span></small><h2><span class="es">Ganador local, NASA Space Apps Challenge 2016.</span><span class="en">Local winner, NASA Space Apps Challenge 2016.</span></h2><p><span class="es">Diseñado una semana después del terremoto, del 22 al 24 de abril.</span><span class="en">Designed one week after the earthquake, 22 to 24 April.</span></p></div></section>
+  <!-- 7 -->
+  <section class="sec travel"><p><span class="es">Siguiente parada: T.W.O.</span><span class="en">Next stop: T.W.O.</span></p></section>
+  <!-- 8-12 T.W.O. -->
+  <section class="sec step"><div class="card"><small><span class="es">El problema</span><span class="en">The problem</span></small><h2><span class="es">La desnutrición no se ve a simple vista.</span><span class="en">Undernutrition hides in plain sight.</span></h2><p><span class="es">Para ayudar a tiempo hay que medir a cada niño, también en las comunidades lejos de la ciudad, donde casi nadie llega a medir.</span><span class="en">Helping in time means measuring every child, including in communities far from the city, where almost no one comes to measure.</span></p></div></section>
+  <section class="sec step"><div class="card"><small><span class="es">La idea</span><span class="en">The idea</span></small><h2><span class="es">Una esfera que viaja y mide.</span><span class="en">An orb that travels and measures.</span></h2><p><span class="es">T.W.O. (Traveler Weighting Object) es una esfera portátil. Un láser mide la talla del niño.</span><span class="en">T.W.O. (Traveler Weighting Object) is a portable orb. A laser measures the child's height.</span></p></div></section>
+  <section class="sec step"><div class="card"><small><span class="es">Peso y muñeca</span><span class="en">Weight and wrist</span></small><h2><span class="es">Todo en una sola visita.</span><span class="en">Everything in one visit.</span></h2><p><span class="es">Una compuerta lateral da paso a la balanza para el peso, y una cinta mide la muñeca.</span><span class="en">A side door opens to the scale for weight, and a tape measures the wrist.</span></p></div></section>
+  <section class="sec step"><div class="card"><small><span class="es">Datos</span><span class="en">Data</span></small><h2><span class="es">Los datos llegan al médico.</span><span class="en">The data reaches the doctor.</span></h2><p><span class="es">Cada medición se sincroniza con médicos y equipos de salud, que ven a tiempo qué niño necesita ayuda.</span><span class="en">Every measurement syncs to doctors and health teams, who see in time which child needs help.</span></p></div></section>
+  <section class="sec step"><div class="card"><small><span class="es">Resultado</span><span class="en">Result</span></small><h2><span class="es">Finalista, Singularity University Ecuador.</span><span class="en">Finalist, Singularity University Ecuador.</span></h2><p><span class="es">Uno de los tres finalistas locales. Hoy es la raíz de bcrra Nutrir.</span><span class="en">One of three local finalists. Today it is the root of bcrra Nourish.</span></p></div></section>
+  <!-- 13 -->
+  <section class="sec step"><div class="card"><small><span class="es">Más en esta orilla</span><span class="en">More on this bank</span></small><h2><span class="es">Dos veces ganador, Premios Latinoamérica Verde.</span><span class="en">Twice a winner, Premios Latinoamérica Verde.</span></h2>
+    <ul class="list">
+      <li><b>SOOT</b><span class="what"><span class="es">Una malla de alto voltaje atrapa el hollín del escape de los buses y lo guarda en un depósito trasero.</span><span class="en">A high-voltage mesh captures soot from bus exhaust into a rear storage unit.</span></span></li>
+      <li><b>Bicifier</b><span class="what"><span class="es">Purificador de agua de emergencia, con filtros, movido a pedal.</span><span class="en">A bicycle-powered emergency water purifier with filters.</span></span></li>
+    </ul></div></section>
+  <!-- 14 -->
+  <section class="sec step"><div class="card"><small><span class="es">Los tres pilares de impacto</span><span class="en">The three impact pillars</span></small><h2><span class="es">Lo que las ganancias financian.</span><span class="en">What the profits fund.</span></h2>
+    <ul class="list">
+      <li><b><i class="pill" style="background:#E2C58C"></i>bcrra Nutrir<span class="en"> · Nourish</span></b><span class="what"><span class="es">Que ningún niño en Ecuador pase hambre.</span><span class="en">No child in Ecuador goes hungry.</span></span><span class="st"><span class="es">primero</span><span class="en">first</span></span></li>
+      <li><b><i class="pill" style="background:#B9C1E2"></i>bcrra Aprender<span class="en"> · Learn</span></b><span class="what"><span class="es">La base de una educación moderna y de calidad para cada niño.</span><span class="en">The foundation of a modern, quality education for every child.</span></span><span class="st"><span class="es">en diseño</span><span class="en">in design</span></span></li>
+      <li><b><i class="pill" style="background:#B5D1BE"></i>bcrra Crecer<span class="en"> · Become</span></b><span class="what"><span class="es">Caminos para que cada adolescente y universitario llegue a su mejor versión.</span><span class="en">Paths for every teen and college student to become their best.</span></span><span class="st"><span class="es">en diseño</span><span class="en">in design</span></span></li>
+    </ul>
+    <p class="meta"><span class="es">Primero Ecuador, luego Latinoamérica, luego todos.</span><span class="en">Ecuador first, then Latin America, then everyone.</span></p></div></section>
+  <!-- 15 -->
+  <section class="sec travel"><p><span class="es">Cruzamos el río: lo que funciona</span><span class="en">Across the river: what works</span></p></section>
+  <!-- 16 -->
+  <section class="sec step left tall" id="productos"><div class="card wide"><small><span class="es">Orilla derecha · la fábrica de ingresos</span><span class="en">Right bank · the income factory</span></small><h2><span class="es">Productos que se sostienen solos.</span><span class="en">Products that pay their own way.</span></h2>
+    <ul class="list">
+      <li><b>Leadcode</b><span class="what"><span class="es">Centro de mando para agentes de IA en paralelo, cada cliente aislado.</span><span class="en">Mission control for parallel AI agents, each client isolated.</span></span><span class="st live"><span class="es">en vivo</span><span class="en">live</span></span></li>
+      <li><b>Rimay</b><span class="what"><span class="es">Centro de contacto nativo en IA.</span><span class="en">AI-native contact center.</span></span><span class="st live"><span class="es">en producción</span><span class="en">in production</span></span></li>
+      <li><b>Tranqui</b><span class="what"><span class="es">Compañero de salud mental: sueño, foco y estrés.</span><span class="en">Mental-health companion: sleep, focus, stress.</span></span><span class="st live"><span class="es">en tiendas</span><span class="en">in stores</span></span></li>
+      <li><b>Kapsule</b><span class="what"><span class="es">Gateway de APIs.</span><span class="en">API gateway.</span></span><span class="st live"><span class="es">en vivo</span><span class="en">live</span></span></li>
+      <li><b>The Celebration</b><span class="what"><span class="es">App de consumo.</span><span class="en">Consumer app.</span></span><span class="st live"><span class="es">en tiendas</span><span class="en">in stores</span></span></li>
+      <li><b>Wikai</b><span class="what"><span class="es">Wiki de empresa nativa en IA, con MCP.</span><span class="en">AI-native company wiki, with MCP.</span></span><span class="st">wikai.wiki</span></li>
+      <li><b>Aporia</b><span class="what"><span class="es">Coach de elocuencia en inglés que suena como tú.</span><span class="en">English eloquence coach that sounds like you.</span></span><span class="st"><span class="es">en construcción</span><span class="en">building</span></span></li>
+      <li><b>Mayu</b><span class="what"><span class="es">Sistema de trabajo para quien dirige varias empresas.</span><span class="en">A work OS for people running several companies.</span></span><span class="st"><span class="es">en pruebas</span><span class="en">testing</span></span></li>
+      <li><b>Dawn</b><span class="what"><span class="es">Despierta con tu voz o la de tu familia.</span><span class="en">Wake up to your own voice or your family's.</span></span><span class="st">beta</span></li>
+      <li><b>Followspot</b><span class="what"><span class="es">Diapositivas que siguen tu voz.</span><span class="en">Slides that follow your voice.</span></span><span class="st"><span class="es">prototipo</span><span class="en">prototype</span></span></li>
+      <li><b>MachineCrew</b><span class="what"><span class="es">Alternativa a SCADA nativa en IA para plantas.</span><span class="en">AI-native SCADA alternative for plants.</span></span><span class="st">MVP</span></li>
+      <li><b>Cero</b><span class="what"><span class="es">Neobanco con agente de IA para Ecuador.</span><span class="en">AI-agent neobank for Ecuador.</span></span><span class="st"><span class="es">prototipo</span><span class="en">prototype</span></span></li>
+      <li><b>Cofab</b><span class="what"><span class="es">Co-diseñador CAD con IA para iPad.</span><span class="en">AI CAD co-designer for iPad.</span></span><span class="st"><span class="es">prototipo</span><span class="en">prototype</span></span></li>
+    </ul></div></section>
+  <!-- 17 -->
+  <section class="sec step left" id="por-que"><div class="card wide"><small><span class="es">Por qué</span><span class="en">Why</span></small><h2 class="big"><span class="es">Las promesas se reciclan. Los resultados no llegan.</span><span class="en">Promises get recycled. Results never arrive.</span></h2>
+    <p><span class="es">Cada elección vuelve a prometer educación, salud, seguridad y empleo. Yo prefiero construir algo que funcione y dejar que los resultados hablen.</span><span class="en">Every election promises education, health, security and jobs all over again. I'd rather build something that works and let the results speak.</span></p>
+    <p><span class="es">Desde niño acompañaba a mi madre, maestra hoy jubilada, en campañas contra la desnutrición en mi ciudad natal. Ahí empezó todo.</span><span class="en">As a child I joined my mother, a now-retired teacher, in campaigns against undernutrition in my hometown. That is where it all began.</span></p>
+    <p class="promise" style="font-size:22px"><span class="es">Hacer, no prometer.</span><span class="en">Deliver, don't promise.</span></p></div></section>
+  <!-- 18 -->
+  <section class="sec person" id="galo"><div class="wrap">
+    <img class="portrait" src="portrait.webp" width="560" height="737" alt="Retrato a lápiz de Galo Becerra / Pencil portrait of Galo Becerra">
+    <div class="prose">
+      <span class="kick"><span class="es">Quién está detrás</span><span class="en">Who is behind it</span></span>
+      <h2 class="big">Galo Becerra</h2>
+      <p><span class="es">Soy ingeniero de formación, pero me considero sobre todo alguien a quien le gusta resolver problemas, vengan de donde vengan. Llevo décadas haciéndolo en proyectos de automatización en plantas de muchas industrias: problemas complejos resueltos de forma simple, con estrategias cuyos resultados crecen y se sostienen en el tiempo.</span><span class="en">I'm an engineer by training, but I see myself above all as someone who loves solving problems, wherever they come from. I've done it for decades in automation projects in plants across many industries: complex problems solved simply, with strategies whose results grow and last.</span></p>
+      <p><span class="es">He formado y guiado a decenas de personas. Lo que más me enorgullece: que recuerden haber trabajado conmigo como una gran experiencia.</span><span class="en">I have hired and coached dozens of people. What I'm proudest of: they remember working with me as a great experience.</span></p>
+      <div class="facts">
+        <div><h3><span class="es">Hoy</span><span class="en">Today</span></h3><ul><li>Director of AI Engineering, Cadre AI</li><li>COO, TodoLegal</li><li><span class="es">Tech Lead, Thoughtworks (CoE de AIOps)</span><span class="en">Tech Lead, Thoughtworks (AIOps CoE)</span></li></ul></div>
+        <div><h3><span class="es">Empresas fundadas</span><span class="en">Companies founded</span></h3><ul><li><span class="es">ECX Labs, cofundador (2017–hoy)</span><span class="en">ECX Labs, co-founder (2017–today)</span></li><li>Total Automation Solutions, CEO (2012–2019)</li></ul></div>
+        <div><h3><span class="es">Premios</span><span class="en">Awards</span></h3><ul><li><span class="es">NASA Space Apps 2016, ganador local</span><span class="en">NASA Space Apps 2016, local winner</span></li><li><span class="es">Singularity University Ecuador, finalista</span><span class="en">Singularity University Ecuador, finalist</span></li><li><span class="es">Premios Latinoamérica Verde, 2 veces</span><span class="en">Premios Latinoamérica Verde, twice</span></li></ul></div>
+        <div><h3><span class="es">Charlas</span><span class="en">Talks</span></h3><ul><li><span class="es">~10 años sobre estrategia de IA: medir la madurez, construir una estrategia que evolucione y entregue resultados medibles.</span><span class="en">~10 years on AI strategy: assess maturity, build a strategy that evolves and delivers measurable results.</span></li><li>Bancolombia Bintec 2025 · 2026</li></ul></div>
+      </div>
+    </div>
+  </div></section>
+  <!-- 19 -->
+  <section class="sec person found"><div class="wrap">
+    <span class="kick"><span class="es">El cimiento</span><span class="en">The foundation</span></span>
+    <h2 class="big"><span class="es">Mi familia no es mi pilar. Es mi cimiento.</span><span class="en">My family is not my pillar. It is my foundation.</span></h2>
+    <div class="roles"><div><span class="es">Mi esposa</span><span class="en">My wife</span></div><div><span class="es">Mi madre</span><span class="en">My mother</span><span><span class="es">maestra</span><span class="en">teacher</span></span></div><div><span class="es">Mi padre</span><span class="en">My father</span></div><div><span class="es">Mi hermano</span><span class="en">My brother</span></div></div>
+    <div class="giving">
+      <div><b><span class="es">20+ años</span><span class="en">20+ years</span></b><span class="es">donante de UNICEF, sin parar, incluso en los años difíciles.</span><span class="en">a UNICEF donor without a break, even in the hard years.</span></div>
+      <div><b><span class="es">Cada año</span><span class="en">Every year</span></b><span class="es">regalos y comidas para niños y personas que lo necesitan.</span><span class="en">gifts and meals for children and people in need.</span></div>
+    </div>
+    <p class="lead" style="margin-top:28px"><span class="es">Una persona puede construir su propio futuro y nunca dejar de devolver, de crear impacto.</span><span class="en">A person can build their own future and never stop giving back and creating impact.</span></p>
+  </div></section>
+  <!-- 20 -->
+  <section class="sec contact" id="contacto"><div class="copy">
+    <span class="kick"><span class="es">Contacto</span><span class="en">Contact</span></span>
+    <h2 class="big"><span class="es">¿Construimos algo que funcione?</span><span class="en">Shall we build something that works?</span></h2>
+    <p class="lead"><span class="es">Para productos, alianzas de impacto o charlas sobre estrategia de IA.</span><span class="en">For products, impact partnerships or talks on AI strategy.</span></p>
+    <div class="links"><a class="main" href="mailto:galo@bcrra.xyz">galo@bcrra.xyz</a><a href="https://www.linkedin.com/in/galobecerra" target="_blank" rel="noopener">LinkedIn</a></div>
+  </div></section>
+</main>
+<footer>
+  <span>© 2026 bcrra · <span class="es">fundado por Galo Becerra</span><span class="en">founded by Galo Becerra</span></span>
+  <span><span class="es">Los productos de bcrra se comercializan en EE. UU. y otros mercados a través de Resiliencely, Inc.</span><span class="en">bcrra products are sold in the US and other markets by Resiliencely, Inc.</span></span>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+{
+  const root = document.documentElement;
+  const clamp = (v, a, b) => Math.max(a, Math.min(b, v)), sm = t => t * t * (3 - 2 * t), sstep = (a, b, v) => sm(clamp((v - a) / (b - a), 0, 1));
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // sections drive a continuous chapter index t
+  const secs = [...document.querySelectorAll('main > section')];
+  const N = secs.length - 1;
+  let tops = [];
+  const measure = () => { tops = secs.map(s => s.offsetTop); readT(); };
+  let tNow = 0, tGoal = 0;
+  const readT = () => {
+    const y = scrollY; let i = 0;
+    while (i < N && y >= tops[i + 1]) i++;
+    tGoal = i >= N ? N : i + clamp((y - tops[i]) / Math.max(1, tops[i + 1] - tops[i]), 0, 1);
+    const maxY = document.documentElement.scrollHeight - innerHeight;
+    if (y >= maxY - 2) tGoal = N;
+  };
+  addEventListener('scroll', readT, { passive: true });
+  addEventListener('resize', measure);
+  addEventListener('load', measure);
+  measure();
+
+  const bes = document.getElementById('l-es'), ben = document.getElementById('l-en');
+  const setL = l => { root.lang = l; bes.setAttribute('aria-pressed', l === 'es'); ben.setAttribute('aria-pressed', l === 'en'); measure(); };
+  bes.addEventListener('click', () => setL('es'));
+  ben.addEventListener('click', () => setL('en'));
+
+  // pencil stories: each draws one group per section, from its base section
+  const veil = document.getElementById('veil');
+  const stories = [['drawA', 'a', 2], ['drawB', 'b', 8]].map(([id, k, base]) => ({
+    el: document.getElementById(id), base,
+    groups: [1, 2, 3, 4, 5].map(i => {
+      const g = document.getElementById(k + i);
+      return { g, d: [...g.querySelectorAll('.d')], o: [...g.querySelectorAll('.dash,.dl')] };
+    })
+  }));
+  const story = t => {
+    let v = 0;
+    for (const s of stories) {
+      const b = s.base, show = sstep(b - .6, b - .05, t) * (1 - sstep(b + 4.3, b + 4.75, t));
+      v = Math.max(v, show * .9);
+      s.el.style.opacity = show.toFixed(3);
+      if (show <= 0) continue;
+      s.groups.forEach(({ g, d, o }, i) => {
+        const p = sstep(b - .5 + i, b + .1 + i, t);
+        d.forEach(el => el.style.strokeDashoffset = (1 - p).toFixed(3));
+        const q = sstep(b - .2 + i, b + .15 + i, t).toFixed(3);
+        o.forEach(el => el.style.opacity = q);
+        g.style.opacity = i === 0 ? (1 - sstep(b + .6, b + 1.1, t) * .7).toFixed(3) : 1;
+      });
+    }
+    veil.style.opacity = v.toFixed(3);
+  };
+
+  const canvas = document.getElementById('stage');
+  let renderer = null;
+  try { if (!window.THREE) throw 0; renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true }); } catch (e) { document.body.classList.add('nogl'); }
+  if (!renderer) { const loop = () => { tNow = tGoal; story(tNow); requestAnimationFrame(loop); }; requestAnimationFrame(loop); }
+  else {
+    renderer.setPixelRatio(Math.min(devicePixelRatio || 1, 2));
+    renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+    const scene = new THREE.Scene();
+    scene.fog = new THREE.Fog(0xF8F0EA, 80, 250);
+    const camera = new THREE.PerspectiveCamera(38, 1, .5, 700);
+    const hash = (x, z) => { const s = Math.sin(x * 127.1 + z * 311.7) * 43758.5453; return s - Math.floor(s); };
+    const vnoise = (x, z) => { const xi = Math.floor(x), zi = Math.floor(z), xf = sm(x - xi), zf = sm(z - zi);
+      const a = hash(xi, zi), b = hash(xi + 1, zi), c = hash(xi, zi + 1), d = hash(xi + 1, zi + 1);
+      return a + (b - a) * xf + (c - a) * zf + (a - b - c + d) * xf * zf; };
+    const fbm = (x, z) => { let v = 0, a = .5, f = 1; for (let i = 0; i < 4; i++) { v += a * vnoise(x * f, z * f); f *= 2; a *= .5; } return v; };
+
+    // left bank: fund what matters (f) and the pillars (p); right bank: build what works (b)
+    const places = [
+      { id: 'unquake', name: 'unquake.me', x: -16, z: 8, r: 4.2, g: 'f' }, { id: 'two', name: 'T.W.O.', x: -27, z: -12, r: 3.2, g: 'f' },
+      { id: 'soot', name: 'SOOT', x: -10, z: -24, r: 3, g: 'f' }, { id: 'bici', name: 'Bicifier', x: -32, z: 14, r: 3, g: 'f' },
+      { id: 'nutrir', name: '<span class="es">Nutrir</span><span class="en">Nourish</span>', x: -9, z: 30, r: 2.6, g: 'p', c: 0xE2C58C },
+      { id: 'aprender', name: '<span class="es">Aprender</span><span class="en">Learn</span>', x: -21, z: 33, r: 2.6, g: 'p', c: 0xB9C1E2 },
+      { id: 'crecer', name: '<span class="es">Crecer</span><span class="en">Become</span>', x: -33, z: 29, r: 2.6, g: 'p', c: 0xB5D1BE },
+      { id: 'leadcode', name: 'Leadcode', x: 13, z: -18, r: 3.2, g: 'b' }, { id: 'rimay', name: 'Rimay', x: 25, z: 6, r: 3, g: 'b' },
+      { id: 'tranqui', name: 'Tranqui', x: 11, z: 8, r: 2.8, g: 'b' }, { id: 'aporia', name: 'Aporia', x: 30, z: -14, r: 2.8, g: 'b' },
+      { id: 'wikai', name: 'Wikai', x: 17, z: 24, r: 2.8, g: 'b' }, { id: 'follow', name: 'Followspot', x: 22, z: -5, r: 2.6, g: 'b' },
+      { id: 'kapsule', name: 'Kapsule', x: 11, z: -4, r: 2.6, g: 'b' }, { id: 'mayu', name: 'Mayu', x: 31, z: 18, r: 2.6, g: 'b' },
+      { id: 'crew', name: 'MachineCrew', x: 22, z: -29, r: 2.8, g: 'b' }, { id: 'celeb', name: 'The Celebration', x: 35, z: 1, r: 2.6, g: 'b' },
+      { id: 'dawn', name: 'Dawn', x: 26, z: 31, r: 2.6, g: 'b' }, { id: 'cero', name: 'Cero', x: 7, z: -29, r: 2.6, g: 'b' },
+      { id: 'cofab', name: 'Cofab', x: 40, z: 11, r: 2.6, g: 'b' }
+    ];
+    const colOf = q => q.c || (q.g === 'b' ? 0xB4C09A : 0xDDA48C);
+    const baseH = 2.4, waterY = 1.25;
+    const riverX = z => Math.sin(z * .045) * 5 + Math.sin(z * .013 + 1) * 3;
+    const height = (x, z) => {
+      const side = sstep(34, 100, Math.abs(x + Math.sin(z * .03) * 8));
+      const back = sstep(-38, -118, z);
+      let h = 1.7 + fbm(x * .035 + 3, z * .035) * 3 + side * (18 + fbm(x * .02, z * .02) * 30) + back * (22 + fbm(x * .015 + 9, z * .02) * 38);
+      const rd = Math.abs(x - riverX(z)); h = .2 + (h - .2) * sstep(2.2, 6.5 + back * 46, rd);
+      for (const p of places) { const d = Math.hypot(x - p.x, z - p.z); h = baseH + (h - baseH) * sstep(p.r, p.r + 5, d); }
+      return h;
+    };
+    let geo = new THREE.PlaneGeometry(340, 340, 128, 128); geo.rotateX(-Math.PI / 2);
+    const pos = geo.attributes.position;
+    for (let i = 0; i < pos.count; i++) pos.setY(i, height(pos.getX(i), pos.getZ(i)));
+    geo = geo.toNonIndexed();
+    const P = geo.attributes.position, cols = new Float32Array(P.count * 3);
+    // mostly warm whites, a light touch of sage, sand and peach
+    const cBed = new THREE.Color(0xD9E2DA), cFloor = new THREE.Color(0xE3E7D6), cSand = new THREE.Color(0xEFE6D7), cRose = new THREE.Color(0xF2E2D8), cSnow = new THREE.Color(0xFCFAF6), tmp = new THREE.Color();
+    for (let i = 0; i < P.count; i += 3) {
+      const y = (P.getY(i) + P.getY(i + 1) + P.getY(i + 2)) / 3, j = hash(i * .37, y) * .03;
+      if (y < 1.6) tmp.copy(cBed); else if (y < 5) tmp.copy(cFloor).lerp(cSand, sstep(2.6, 5, y));
+      else if (y < 22) tmp.copy(cSand).lerp(cRose, sstep(5, 22, y)); else tmp.copy(cRose).lerp(cSnow, sstep(20, 38, y));
+      tmp.offsetHSL(0, 0, j - .015);
+      for (let k = 0; k < 3; k++) { cols[(i + k) * 3] = tmp.r; cols[(i + k) * 3 + 1] = tmp.g; cols[(i + k) * 3 + 2] = tmp.b; }
+    }
+    geo.setAttribute('color', new THREE.BufferAttribute(cols, 3)); geo.computeVertexNormals();
+    const terrain = new THREE.Mesh(geo, new THREE.MeshStandardMaterial({ vertexColors: true, flatShading: true, roughness: 1, metalness: 0 }));
+    terrain.receiveShadow = true; scene.add(terrain);
+    const water = new THREE.Mesh(new THREE.PlaneGeometry(340, 340), new THREE.MeshStandardMaterial({ color: 0xDCE7E8, roughness: .35, metalness: 0, transparent: true, opacity: .9 }));
+    water.rotation.x = -Math.PI / 2; water.position.y = waterY; scene.add(water);
+
+    scene.add(new THREE.HemisphereLight(0xFFFFFF, 0xD3C8BE, .72));
+    const sun = new THREE.DirectionalLight(0xFFF1E6, .42);
+    sun.position.set(-50, 70, 40); sun.castShadow = true; sun.shadow.mapSize.set(2048, 2048);
+    Object.assign(sun.shadow.camera, { left: -75, right: 75, top: 75, bottom: -75, near: 10, far: 230 }); sun.shadow.bias = -.0008; scene.add(sun);
+
+    const M = c => new THREE.MeshStandardMaterial({ color: c, roughness: .9 });
+    const pale = M(0xFBF7F2), warm = M(0xEFE2D5), clayM = M(0xD9A48B), sageM = M(0xCCD5B8);
+    const pencil = new THREE.LineBasicMaterial({ color: 0x4A3F37, transparent: true, opacity: .3 });
+    const add = (g, m, x, y, z, rot) => { const o = new THREE.Mesh(g, m); o.position.set(x, y, z); if (rot) o.rotation.set(...rot); o.castShadow = o.receiveShadow = true;
+      o.add(new THREE.LineSegments(new THREE.EdgesGeometry(g, 25), pencil)); scene.add(o); return o; };
+    const y0 = baseH + .45, by = id => places.find(p => p.id === id);
+    for (const p of places) {
+      add(new THREE.CylinderGeometry(p.r, p.r + .3, .5, 48), pale, p.x, baseH + .2, p.z);
+      const ring = new THREE.Mesh(new THREE.TorusGeometry(p.r + .7, .06, 6, 80), new THREE.MeshBasicMaterial({ color: colOf(p), transparent: true, opacity: .7 }));
+      ring.rotation.x = Math.PI / 2; ring.position.set(p.x, baseH + .05, p.z); scene.add(ring);
+    }
+    const C = (r1, r2, h, s = 16) => new THREE.CylinderGeometry(r1, r2, h, s), B = (a, b, c) => new THREE.BoxGeometry(a, b, c), S = (r, a = 16, b = 12) => new THREE.SphereGeometry(r, a, b);
+    let p;
+    // fund bank
+    p = by('unquake'); add(B(2, 1.3, 1.3), warm, p.x, y0 + .65, p.z); add(C(.07, .07, 3.4, 6), pale, p.x + .6, y0 + 3, p.z); add(S(.22, 12, 8), clayM, p.x + .6, y0 + 4.7, p.z);
+    p = by('two'); add(C(.5, .9, .6), warm, p.x, y0 + .3, p.z); add(S(1.5, 24, 16), pale, p.x, y0 + 2.1, p.z);
+    p = by('soot'); add(B(3.6, 1.4, 1.4), pale, p.x, y0 + .7, p.z); add(B(1.2, 1.2, 1.2), warm, p.x + 2.3, y0 + .9, p.z);
+    p = by('bici'); add(new THREE.TorusGeometry(.8, .1, 8, 24), warm, p.x - 1, y0 + .8, p.z); add(new THREE.TorusGeometry(.8, .1, 8, 24), warm, p.x + 1, y0 + .8, p.z); add(C(.5, .5, 1.6), pale, p.x, y0 + 2.2, p.z);
+    for (const id of ['nutrir', 'aprender', 'crecer']) { p = by(id); const m = M(p.c);
+      add(C(1.2, 1.5, .7, 9), pale, p.x, y0 + .35, p.z); add(C(.9, 1.1, .7, 9), m, p.x, y0 + 1.05, p.z); add(C(.55, .8, .7, 9), pale, p.x, y0 + 1.75, p.z); }
+    // build bank
+    p = by('leadcode'); [0, 1, 2].forEach(k => add(B(3 - k * .5, .5, 2.2 - k * .3), k === 1 ? warm : pale, p.x + k * .3, y0 + .25 + k * .6, p.z));
+    p = by('rimay'); add(C(.18, .18, 3, 8), pale, p.x, y0 + 1.5, p.z); add(C(1.4, 1.4, .25, 32), warm, p.x, y0 + 3.1, p.z);
+    p = by('tranqui'); add(new THREE.ConeGeometry(1.3, 2.8, 20), pale, p.x, y0 + 1.4, p.z); add(S(.55), sageM, p.x + 1.5, y0 + .55, p.z + .4);
+    p = by('aporia'); add(new THREE.TorusGeometry(1.5, .22, 8, 32, Math.PI), pale, p.x, y0, p.z); add(new THREE.TorusGeometry(1, .22, 8, 32, Math.PI), warm, p.x, y0, p.z + .8);
+    p = by('wikai'); [0, 1, 2, 3].forEach(k => add(B(.5, 2.4 - (k % 2) * .4, 1.8), k % 2 ? warm : pale, p.x - .9 + k * .6, y0 + 1.2 - (k % 2) * .2, p.z));
+    p = by('follow'); add(C(.12, .12, 2.4, 6), pale, p.x, y0 + 1.2, p.z); add(C(.25, .9, 1.2, 16), warm, p.x, y0 + 2.6, p.z, [0, 0, .6]);
+    p = by('kapsule'); add(C(.7, .7, 1.6, 20), pale, p.x, y0 + 1.5, p.z, [0, 0, Math.PI / 2]); add(S(.7), warm, p.x - .8, y0 + 1.5, p.z); add(S(.7), warm, p.x + .8, y0 + 1.5, p.z);
+    p = by('mayu'); [0, 1, 2, 3].forEach(k => add(B(.9, .35, 1.4), k % 2 ? warm : pale, p.x - 1.4 + k * .95, y0 + .2 + Math.sin(k * 1.6) * .25 + .25, p.z));
+    p = by('crew'); add(C(1.3, 1.3, .5, 10), pale, p.x, y0 + .25, p.z); add(B(1, 1.6, 1), warm, p.x - .4, y0 + 1.3, p.z); add(B(.6, 2.4, .6), pale, p.x + .8, y0 + 1.7, p.z);
+    p = by('celeb'); [-1, 0, 1].forEach(k => { add(C(.05, .05, 2, 6), pale, p.x + k, y0 + 1, p.z); add(new THREE.ConeGeometry(.35, .7, 3), k ? warm : clayM, p.x + k, y0 + 2.2, p.z); });
+    p = by('dawn'); add(new THREE.TorusGeometry(1.3, .2, 8, 32, Math.PI), warm, p.x, y0, p.z); add(new THREE.CircleGeometry(1.1, 32, 0, Math.PI), pale, p.x, y0, p.z);
+    p = by('cero'); [0, 1, 2].forEach(k => add(C(.9, .9, .3, 28), k === 1 ? warm : pale, p.x + k * .08, y0 + .15 + k * .33, p.z));
+    p = by('cofab'); add(new THREE.OctahedronGeometry(1.2), pale, p.x, y0 + 1.3, p.z); add(B(2.2, .15, 1.6), warm, p.x, y0 + .08, p.z);
+
+    // trees, kept off the river and the places
+    const trees = new THREE.InstancedMesh(new THREE.ConeGeometry(.9, 2.6, 7), new THREE.MeshStandardMaterial({ color: 0xC7D0B6, flatShading: true, roughness: 1 }), 140);
+    const m4 = new THREE.Matrix4(); let n = 0;
+    for (let i = 0; n < 140 && i < 6000; i++) {
+      const x = (hash(i, 1.7) - .5) * 160, z = (hash(i, 9.1) - .5) * 160, h = height(x, z);
+      if (h > 14 || h < 2 || places.some(q => Math.hypot(x - q.x, z - q.z) < q.r + 3)) continue;
+      const s = .6 + hash(i, 4.4) * .8; m4.makeScale(s, s, s).setPosition(x, h + 1.2 * s, z); trees.setMatrixAt(n++, m4);
+    }
+    trees.count = n; trees.castShadow = true; scene.add(trees);
+
+    // labels
+    const lbWrap = document.getElementById('labels');
+    const hex = c => '#' + c.toString(16).padStart(6, '0');
+    const mk = (html, cls, v, show) => { const d = document.createElement('div'); d.className = 'lb ' + cls; d.innerHTML = html; lbWrap.appendChild(d); return { d, v, show }; };
+    const final = t => t > N - .25;
+    const showFor = { f: t => (t > 12.7 && t < 14.9) || final(t), p: t => (t > 12.7 && t < 14.9) || final(t), b: t => (t > 14.6 && t < 16.9) || final(t) };
+    const lbs = places.map(q => mk(`<i style="background:${hex(colOf(q))}"></i>${q.name}`, '', new THREE.Vector3(q.x, 6.5, q.z), showFor[q.g]));
+    lbs.push(mk('<span class="es">Financiamos lo que importa</span><span class="en">Fund what matters</span><small><span class="es">impacto social</span><span class="en">social impact</span></small>', 'side', new THREE.Vector3(-24, 16, -36), t => t < .8));
+    lbs.push(mk('<span class="es">Construimos lo que funciona</span><span class="en">Build what works</span><small><span class="es">productos, servicios y apps</span><span class="en">products, services and apps</span></small>', 'side', new THREE.Vector3(24, 16, -36), t => t < .8));
+
+    // camera keyframes, one per section
+    const T = by('two'), Uq = [-16, 2, 8], Tw = [T.x, 2.4, T.z];
+    const K = [
+      [[0, 30, 96], [0, 8, -30]],
+      [[-8, 22, 52], [-16, 2, 6]],
+      [[-6, 12, 26], Uq], [[-4, 13, 25], Uq], [[-8, 14, 25], Uq], [[-12, 13, 24], Uq], [[-6, 16, 30], Uq],
+      [[-12, 24, 30], [-25, 2, -8]],
+      [[-16, 11, 6], Tw], [[-14, 12, 4], Tw], [[-18, 12, 5], Tw], [[-21, 11, 4], Tw], [[-15, 14, 8], Tw],
+      [[-56, 26, 34], [-20, 2, -4]],
+      [[-21, 15, 64], [-21, 3, 28]],
+      [[8, 30, 70], [18, 2, 0]],
+      [[44, 30, 52], [22, 2, 0]],
+      [[0, 72, 132], [0, 0, -30]],
+      [[0, 62, 124], [0, 0, -30]],
+      [[0, 52, 112], [0, 4, -30]],
+      [[0, 30, 96], [0, 8, -30]]
+    ].map(([a, b]) => [new THREE.Vector3(...a), new THREE.Vector3(...b)]);
+    const cp = new THREE.Vector3(), cl = new THREE.Vector3(), v = new THREE.Vector3();
+    const size = () => { const w = innerWidth, h = innerHeight; renderer.setSize(w, h, false); camera.aspect = w / h; camera.fov = w < 720 ? 54 : 38; camera.updateProjectionMatrix(); };
+    addEventListener('resize', size); size();
+    let clock = 0;
+    const frame = () => {
+      clock += 1 / 60;
+      tNow = reduce ? tGoal : tNow + (tGoal - tNow) * .08;
+      const last = K.length - 1, i = Math.min(last - 1, Math.floor(tNow)), f = sm(clamp(tNow - i, 0, 1));
+      cp.lerpVectors(K[i][0], K[i + 1][0], f); cl.lerpVectors(K[i][1], K[i + 1][1], f);
+      if (!reduce) { cp.x += Math.sin(clock * .15) * 1.2; cp.y += Math.sin(clock * .2) * .4; }
+      camera.position.copy(cp); camera.lookAt(cl);
+      const w = innerWidth, h = innerHeight;
+      for (const lb of lbs) { v.copy(lb.v).project(camera); const vis = lb.show(tNow) && v.z < 1;
+        lb.d.classList.toggle('on', vis); lb.d.style.left = ((v.x + 1) / 2 * w) + 'px'; lb.d.style.top = ((1 - v.y) / 2 * h) + 'px'; }
+      story(tNow);
+      renderer.render(scene, camera);
+      requestAnimationFrame(frame);
+    };
+    requestAnimationFrame(frame);
+  }
+}
+</script>
+</body>
+</html>
