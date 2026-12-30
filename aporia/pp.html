@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de privacidad de Aporia</title>
+<meta name="description" content="Qué datos recopila Aporia, para qué, quién los recibe y cómo eliminarlos.">
+<meta property="og:title" content="Aporia privacy policy">
+<meta property="og:description" content="What Aporia collects, why, who receives it and how to delete it.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://bcrra.xyz/aporia/pp">
+<link rel="canonical" href="https://bcrra.xyz/aporia/pp">
+<meta name="theme-color" content="#F4E7DE">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#2E2A26;--body:#4A433C;--soft:#6B625A;--line:rgba(46,42,38,.12);--clay:#A4644D;--clay-deep:#8E5440;--card:rgba(251,248,244,.93);--g:max(4vw,16px)}
+*{box-sizing:border-box}
+html{color-scheme:light;scroll-padding-top:84px;-webkit-text-size-adjust:100%}
+body{margin:0;min-height:100vh;display:flex;flex-direction:column;font:16px/1.6 Inter,system-ui,sans-serif;color:var(--body);background:linear-gradient(180deg,#F4E7DE 0%,#F8F0E9 42%,#FBF8F4 100%)}
+html[lang=es] .en,html[lang=en] .es{display:none}
+h1,h2,h3{font-family:"Inter Tight",Inter,sans-serif;color:var(--ink);letter-spacing:-.03em;line-height:1.08;margin:0;text-wrap:balance}
+h1{font-size:clamp(34px,5vw,54px);font-weight:400}
+h2{font-size:24px;font-weight:500;margin-top:44px}
+h3{font-size:18px;font-weight:500;letter-spacing:-.02em;margin-top:24px}
+p,ul,ol{margin:12px 0 0}
+ul,ol{padding-left:1.25em}li{margin-top:8px}
+strong{font-weight:500;color:var(--ink)}
+a{color:var(--clay-deep);text-underline-offset:3px;overflow-wrap:anywhere}
+:where(a,button):focus-visible{outline:2px solid var(--clay);outline-offset:2px}
+.top{position:sticky;top:0;z-index:2;display:flex;align-items:center;gap:8px 20px;padding:12px var(--g);background:#FAF6F1;border-bottom:1px solid var(--line)}
+.logo svg{height:28px;width:auto;display:block}
+.top nav{margin-left:auto;display:flex;gap:4px}
+.top nav a{font-size:14px;color:var(--soft);text-decoration:none;padding:10px;border-radius:999px;white-space:nowrap}
+.top nav a:hover,.top nav a[aria-current]{color:var(--ink)}
+.top nav a[aria-current]{font-weight:500}
+.lang{display:inline-flex;border:1px solid var(--line);border-radius:999px;padding:3px;background:rgba(251,248,244,.6)}
+.lang button{font:500 14px Inter,sans-serif;border:0;background:none;color:var(--soft);border-radius:999px;min-width:44px;min-height:36px;cursor:pointer}
+.lang button[aria-pressed=true]{background:var(--ink);color:#FAF6F1}
+main{flex:1;width:100%;max-width:1120px;margin:0 auto;padding:72px var(--g) 96px}
+.doc{max-width:720px;margin:0 auto}
+.draft{display:inline-block;font-size:14px;color:var(--soft);border:1px solid var(--line);border-radius:16px;background:var(--card);padding:8px 14px;margin-top:20px}
+.jump{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);font-weight:500;text-decoration:none}
+.btn:hover{border-color:rgba(46,42,38,.24)}
+table{width:100%;border-collapse:collapse;font-size:15px;line-height:1.5}
+th{text-align:left;font-weight:500;color:var(--ink)}
+th,td{vertical-align:top;padding:12px 16px 12px 0;border-bottom:1px solid var(--line)}
+td:first-child{color:var(--ink)}
+.scroll{overflow-x:auto;margin-top:16px}
+.hero{max-width:820px;padding:24px 0 56px}
+.hero h1{font-size:clamp(40px,6vw,76px)}
+.hero p{font-size:19px;max-width:34em;margin-top:16px}
+.hero .promise{font:400 clamp(21px,2.4vw,26px)/1.25 "Inter Tight",Inter,sans-serif;letter-spacing:-.02em;color:var(--clay);margin-top:20px}
+.cards{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:16px}
+.card{grid-column:span 2;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:28px}
+.card:nth-child(-n+2){grid-column:span 3}
+.card h2,.data h2{margin:0;font-size:26px}
+.data{max-width:720px;padding-top:64px}
+footer{padding:22px var(--g) 28px;font-size:13px;color:var(--soft);display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between;border-top:1px solid var(--line)}
+@media(max-width:760px){
+.top{flex-wrap:wrap}.lang{margin-left:auto}.top nav{order:3;width:100%;margin:0 0 0 -10px;justify-content:space-between}
+main{padding-top:40px;padding-bottom:64px}.hero{padding-top:0;padding-bottom:36px}
+.card,.card:nth-child(-n+2){grid-column:1/-1;padding:24px}
+html{scroll-padding-top:128px}
+thead{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+tr{display:block;border-bottom:1px solid var(--line);padding:12px 0}td{display:block;border:0;padding:2px 0}td:first-child{font-weight:500}
+}
+</style>
+</head>
+<body data-title-es="Política de privacidad de Aporia" data-title-en="Aporia privacy policy">
+<header class="top">
+  <a class="logo" href="/" aria-label="bcrra"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 193.1 68" width="193" height="68" xmlns:c2pa="http://c2pa.org/manifest"><g transform="translate(-7.2 -14.0) scale(1.4)" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M8 46C20 30 26 34 32 24C38 34 44 30 56 46" stroke="#2E2A26" stroke-width="3"/><path d="M32 24V50" stroke="#A4644D" stroke-width="2.5"/></g><g fill="#2E2A26"><path transform="translate(85.20 56) scale(0.02344 -0.02344)" d="M655.2021484375 -21.9998779296875Q554.0025024414062 -21.9998779296875 489.7025451660156 12.399993896484375Q425.402587890625 46.79986572265625 388.802490234375 92.89984130859375Q352.202392578125 138.99981689453125 332.40234375 174.400146484375H314.4024658203125V0H103.599609375V1490H320.00244140625V936.3997802734375H332.40234375Q352.00238037109375 971.0001220703125 387.60247802734375 1017.0001525878906Q423.20257568359375 1063.0001831054688 486.9025573730469 1097.5000915527344Q550.6025390625 1132 654.4022216796875 1132Q789.40185546875 1132 894.9017639160156 1063.8001403808594Q1000.4016723632812 995.6002807617188 1061.4017028808594 866.7003173828125Q1122.4017333984375 737.8003540039062 1122.4017333984375 556.4000244140625Q1122.4017333984375 376.1998291015625 1062.4017333984375 246.39987182617188Q1002.4017333984375 116.59991455078125 896.8018188476562 47.300018310546875Q791.201904296875 -21.9998779296875 655.2021484375 -21.9998779296875ZM608.0006103515625 162.802001953125Q704.7999877929688 162.802001953125 770.0995788574219 215.1016845703125Q835.399169921875 267.4013671875 868.698974609375 356.9009094238281Q901.998779296875 446.40045166015625 901.998779296875 558Q901.998779296875 668.9995727539062 869.0989685058594 756.8991394042969Q836.1991577148438 844.7987060546875 771.299560546875 895.9984130859375Q706.3999633789062 947.1981201171875 608.0006103515625 947.1981201171875Q513.001220703125 947.1981201171875 448.20159912109375 898.7983703613281Q383.4019775390625 850.3986206054688 349.90216064453125 762.8990478515625Q316.40234375 675.3994750976562 316.40234375 558Q316.40234375 441.00054931640625 350.3021545410156 352.0010070800781Q384.20196533203125 263.00146484375 449.4015808105469 212.9017333984375Q514.6011962890625 162.802001953125 608.0006103515625 162.802001953125Z"/><path transform="translate(111.30 56) scale(0.02344 -0.02344)" d="M572.8006591796875 -23.199951171875Q411.600341796875 -23.199951171875 294.900146484375 50.9000244140625Q178.199951171875 125 115.29986572265625 254.89999389648438Q52.3997802734375 384.79998779296875 52.3997802734375 552.800048828125Q52.3997802734375 724.0000610351562 116.49984741210938 854.300048828125Q180.59991455078125 984.6000366210938 297.30010986328125 1058.3000183105469Q414.00030517578125 1132 571.20068359375 1132Q698.6012573242188 1132 798.2015686035156 1085.2998046875Q897.8018798828125 1038.599609375 959.4019470214844 953.8992614746094Q1021.0020141601562 869.1989135742188 1032.40185546875 755.9984130859375H820.3994140625Q808.99951171875 808.5985107421875 777.5996704101562 852.5984497070312Q746.1998291015625 896.598388671875 695.0000915527344 922.6983032226562Q643.8003540039062 948.7982177734375 574.000732421875 948.7982177734375Q483.40130615234375 948.7982177734375 415.60174560546875 901.198486328125Q347.80218505859375 853.5987548828125 309.9024353027344 765.7991638183594Q272.002685546875 677.9995727539062 272.002685546875 558Q272.002685546875 436.6004638671875 309.1024475097656 347.0008850097656Q346.20220947265625 257.40130615234375 414.4017639160156 208.70156860351562Q482.601318359375 160.0018310546875 574.000732421875 160.0018310546875Q668.0003051757812 160.0018310546875 734.2999572753906 211.80178833007812Q800.599609375 263.60174560546875 820.3994140625 354.001708984375H1032.40185546875Q1020.802001953125 245.20111083984375 961.701904296875 160.10073852539062Q902.601806640625 75.0003662109375 803.9014892578125 25.90020751953125Q705.201171875 -23.199951171875 572.8006591796875 -23.199951171875Z"/><path transform="translate(135.19 56) scale(0.02344 -0.02344)" d="M103.599609375 0V1118H312.8023681640625V939.199462890625H324.8023681640625Q355.60235595703125 1029.39990234375 433.30218505859375 1081.4999389648438Q511.00201416015625 1133.5999755859375 608.8018798828125 1133.5999755859375Q629.2019653320312 1133.5999755859375 656.8019409179688 1132.3999328613281Q684.4019165039062 1131.1998901367188 701.2020263671875 1128.7998046875V921.19775390625Q688.0017700195312 924.9978637695312 654.5016174316406 929.0978698730469Q621.00146484375 933.1978759765625 586.801513671875 933.1978759765625Q510.2017822265625 933.1978759765625 449.60198974609375 900.6979675292969Q389.002197265625 868.1980590820312 354.5023193359375 811.4981994628906Q320.00244140625 754.79833984375 320.00244140625 681.198486328125V0Z"/><path transform="translate(150.18 56) scale(0.02344 -0.02344)" d="M103.599609375 0V1118H312.8023681640625V939.199462890625H324.8023681640625Q355.60235595703125 1029.39990234375 433.30218505859375 1081.4999389648438Q511.00201416015625 1133.5999755859375 608.8018798828125 1133.5999755859375Q629.2019653320312 1133.5999755859375 656.8019409179688 1132.3999328613281Q684.4019165039062 1131.1998901367188 701.2020263671875 1128.7998046875V921.19775390625Q688.0017700195312 924.9978637695312 654.5016174316406 929.0978698730469Q621.00146484375 933.1978759765625 586.801513671875 933.1978759765625Q510.2017822265625 933.1978759765625 449.60198974609375 900.6979675292969Q389.002197265625 868.1980590820312 354.5023193359375 811.4981994628906Q320.00244140625 754.79833984375 320.00244140625 681.198486328125V0Z"/><path transform="translate(165.17 56) scale(0.02344 -0.02344)" d="M428.3994140625 -24.39990234375Q322.19940185546875 -24.39990234375 236.09945678710938 15.10003662109375Q149.99951171875 54.5999755859375 99.99957275390625 130.59991455078125Q49.9996337890625 206.599853515625 49.9996337890625 315.9998779296875Q49.9996337890625 411.1998291015625 86.59954833984375 471.7998962402344Q123.199462890625 532.3999633789062 185.19937133789062 568.300048828125Q247.19927978515625 604.2001342773438 323.29925537109375 622.3002014160156Q399.39923095703125 640.4002685546875 479.1993408203125 649.6002197265625Q579.5992431640625 661.400146484375 641.6991577148438 669.0001831054688Q703.799072265625 676.6002197265625 732.4990234375 694.1002502441406Q761.198974609375 711.6002807617188 761.198974609375 750.8001708984375V756.400146484375Q761.198974609375 850.599365234375 707.7992858886719 902.89892578125Q654.3995971679688 955.198486328125 548.8004150390625 955.198486328125Q439.6011962890625 955.198486328125 376.401611328125 907.3988342285156Q313.2020263671875 859.5991821289062 289.2022705078125 800.3992919921875L84.3997802734375 846.798583984375Q120.99932861328125 948.798583984375 191.29913330078125 1011.5989379882812Q261.59893798828125 1074.3992919921875 353.0992431640625 1103.1996459960938Q444.59954833984375 1132 545.2005615234375 1132Q612.2013549804688 1132 687.20166015625 1116.3998107910156Q762.2019653320312 1100.7996215820312 828.8019714355469 1059.1994934082031Q895.4019775390625 1017.599365234375 937.3018798828125 940.6995239257812Q979.2017822265625 863.7996826171875 979.2017822265625 742.0003662109375V0H766.3992919921875V153.2000732421875H758.3992919921875Q737.9990844726562 111.79974365234375 695.6990051269531 70.8997802734375Q653.39892578125 29.99981689453125 587.3990173339844 2.799957275390625Q521.3991088867188 -24.39990234375 428.3994140625 -24.39990234375ZM475.20068359375 149.601318359375Q566 149.601318359375 630.0996398925781 185.40106201171875Q694.1992797851562 221.2008056640625 728.0991516113281 279.1004638671875Q761.9990234375 337.0001220703125 761.9990234375 402.39990234375V547.1990966796875Q749.9989624023438 535.5991821289062 717.1991882324219 525.9992370605469Q684.3994140625 516.3992919921875 642.2997436523438 508.99932861328125Q600.2000732421875 501.599365234375 559.9003601074219 496.3993835449219Q519.6006469726562 491.19940185546875 493.20068359375 487.9993896484375Q430.200927734375 479.3994140625 377.9012756347656 460.49945068359375Q325.60162353515625 441.5994873046875 294.4018859863281 406.4996643066406Q263.2021484375 371.39984130859375 263.2021484375 312.80029296875Q263.2021484375 232.2008056640625 322.9017333984375 190.90106201171875Q382.601318359375 149.601318359375 475.20068359375 149.601318359375Z"/></g><metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTplMWYzN2M2Ny1mMGNiLTQ4ZjgtODliYi02MGEzYTJlMWI5ODMAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaGLRG+JGIxh8d6A3OCHGL78AAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo0YWEzY2E4Yy1iZTkyLTQxNjctYTcwZS02M2ViZjFjMzQwMWZscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoXH/t85g0T5DBjeQ6TVPF0wAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggBSLUrVWuT/pU7B5zGwd1f7BsbvRHIkGWIHWFrXM/c+OkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaDZXP++vJXcY69aS8VPdmjgAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIPnci20IKJwH98gDaHvY6lXRttvhq94h+v5fFsLmn3/aZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GSCeZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmUxZjM3YzY3LWYwY2ItNDhmOC04OWJiLTYwYTNhMmUxYjk4My9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjRmM2M5ZjhkLTYzNDMtNGRhOS1iN2VkLWMxMzc0ODJiZWUzYnJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCAFItStVa5P+lTsHnMbB3V/sGxu9EciQZYgdYWtcz9z46JjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggG8X5z4s1RbZ4P52B9e4Qs0sAZyFDYF+5mPRXl9MZs7KiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggWdJ9tSbwpieDyOH1rrWELrKiNPGmIdF/1PlrzdTFwtZ0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQE4WJD5IAiPWgLowuL0Path3sN6HGx37TQ8H0GFkqcme5v3Ro3MLuuPUtTLJycDUqQd/rZFgDgeqOfsuKS77vDw=</c2pa:manifest></metadata></svg>
+</a>
+  <nav aria-label="Aporia"><a href="/aporia">Aporia</a><a href="/aporia/support"><span class="es">Soporte</span><span class="en">Support</span></a><a href="/aporia/pp" aria-current=page><span class="es">Privacidad</span><span class="en">Privacy</span></a><a href="/aporia/terms"><span class="es">Términos</span><span class="en">Terms</span></a></nav>
+  <div class="lang" role="group" aria-label="Idioma / Language"><button id="b-es" aria-pressed="true">ES</button><button id="b-en" aria-pressed="false">EN</button></div>
+</header>
+<main>
+<article class="doc es" lang="es"><h1>Política de privacidad de Aporia</h1><p class="draft">Borrador del 30 de diciembre de 2026. Pendiente de revisión legal; puede cambiar.</p>
+<p>Aporia es un coach de voz. Para ayudarte a hablar mejor, tiene que escucharte. Esta política explica qué datos recopilamos, para qué, quién nos ayuda a procesarlos, cuánto tiempo los guardamos y qué control tienes sobre ellos.</p>
+<h2>Quiénes somos</h2>
+<p>Resiliencely, Inc., una sociedad de Delaware con domicilio en 390 NE 191st St, Ste 17099, Miami, FL 33179, EE. UU. ("nosotros"), es la responsable del tratamiento de tus datos personales. Contacto: <a href="mailto:privacy@resiliencely.com">privacy@resiliencely.com</a>.</p>
+<h2>Qué recopilamos</h2>
+<ul>
+<li><strong>Datos de tu cuenta.</strong> Tu correo electrónico, tu nombre y el método con el que inicias sesión (Apple, Google o correo). Si tu proveedor no comparte un nombre, creamos uno a partir de tu correo. Google también puede compartir tu foto de perfil con nuestro sistema de inicio de sesión.</li>
+<li><strong>Tu voz, mientras hablas.</strong> Cuando tocas el micrófono, el audio va de tu teléfono a un servicio de voz que lo convierte en texto. <strong>Aporia no guarda grabaciones.</strong> No conservamos tu audio en nuestros servidores ni en tu teléfono.</li>
+<li><strong>Transcripciones.</strong> El texto de lo que dijiste en la calibración, las sesiones y las noticias.</li>
+<li><strong>Tu perfil de trabajo.</strong> Tu cargo, área, nivel, región, las personas con las que hablas y tu objetivo, según lo que nos cuentas, y los escenarios de práctica que se escriben para ti a partir de eso.</li>
+<li><strong>Resultados.</strong> Puntajes, tu punto de partida, las frases que repites, las palabras en las que dudas, errores gramaticales recurrentes, el vocabulario que usas, resúmenes de sesiones y tu perfil de voz: cómo se comparan tu tono y tus hábitos al hablar en español y en inglés, en puntajes y notas breves, no en audio.</li>
+<li><strong>Reuniones importadas, si decides importarlas.</strong> Tú eliges qué persona eres, y solo las líneas de esa persona salen de tu teléfono. Antes se eliminan en el dispositivo los correos electrónicos, los enlaces y los números largos, como la mayoría de los teléfonos. Los nombres de personas y empresas y los números cortos no se eliminan. Tus líneas se analizan igual que tus respuestas en las sesiones. Guardamos los resultados: puntajes, notas breves, una sugerencia para el coach, la cantidad de reuniones y minutos, y una huella que nos permite notar si la misma reunión se importa dos veces. No guardamos la transcripción. Importa solo transcripciones que tengas derecho a usar y quita antes la información confidencial.</li>
+<li><strong>Preferencias.</strong> Tu estilo de coaching, tus temas y las noticias que ya escuchaste. Tu cuenta también guarda ajustes de los servicios de voz y de coaching y de un límite mensual.</li>
+<li><strong>Tu consentimiento.</strong> Qué versión de nuestros términos y de esta política aceptaste, y cuándo.</li>
+<li><strong>Tu plan.</strong> Qué plan tienes. Si compras un plan de pago, el App Store o Google Play gestiona el pago, y nunca recibimos los datos de tu tarjeta.</li>
+<li><strong>Registros de uso y costo.</strong> Cuánto costó cada función para tu cuenta cada mes, para poder aplicar tu cupo mensual.</li>
+<li><strong>Registros técnicos.</strong> Nuestros servidores registran las solicitudes, por ejemplo la hora, la función utilizada, el identificador de tu cuenta y los errores, para mantener el servicio en marcha y seguro.</li>
+</ul>
+<p>No recopilamos tu ubicación ni tus contactos, y no usamos rastreadores publicitarios.</p>
+<h2>Para qué los usamos y con qué base legal</h2>
+<div class="scroll"><table>
+<thead>
+<tr class="header">
+<th>Finalidad</th>
+<th>Base legal</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Darte el coaching que pediste: transcribir, analizar, dar comentarios y seguir tu progreso</td>
+<td>Ejecución de nuestro contrato contigo</td>
+</tr>
+<tr class="even">
+<td>Procesar tu voz y tus transcripciones</td>
+<td>Tu consentimiento explícito, que das antes de tu primera grabación</td>
+</tr>
+<tr class="odd">
+<td>Mantener el servicio seguro, prevenir abusos y aplicar el cupo mensual</td>
+<td>Nuestro interés legítimo</td>
+</tr>
+<tr class="even">
+<td>Cumplir obligaciones legales</td>
+<td>Obligación legal</td>
+</tr>
+</tbody>
+</table></div>
+<p>No usamos tu voz para identificarte, no vendemos tus datos y no los usamos para publicidad.</p>
+<h2>Quién los recibe</h2>
+<div class="scroll"><table>
+<thead>
+<tr class="header">
+<th>Proveedor</th>
+<th>Qué recibe</th>
+<th>Para qué</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Google Firebase</td>
+<td>Los datos de tu cuenta y todo lo que guardamos</td>
+<td>Inicio de sesión, almacenamiento y alojamiento, en Estados Unidos</td>
+</tr>
+<tr class="even">
+<td>ElevenLabs</td>
+<td>Tu audio mientras hablas, la dirección IP de tu teléfono y el texto que se lee en voz alta, que puede incluir tus propias frases corregidas</td>
+<td>Convertir voz en texto, y la voz del coach</td>
+</tr>
+<tr class="odd">
+<td>Anthropic (Claude)</td>
+<td>Tus transcripciones y el contexto del coaching, como texto</td>
+<td>Análisis y comentarios</td>
+</tr>
+<tr class="even">
+<td>Apple o Google, a través del reconocimiento de voz de tu teléfono</td>
+<td>Tu audio, cuando ElevenLabs no está disponible o ya usaste tu cupo mensual. Tu teléfono puede procesarlo en el dispositivo o enviárselo a ellos</td>
+<td>Convertir voz en texto</td>
+</tr>
+<tr class="odd">
+<td>Google News</td>
+<td>El texto de los temas que eliges, sin tu nombre ni el identificador de tu cuenta</td>
+<td>Buscar noticias para ti</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>ElevenLabs.</strong> Desactivamos la opción que le permite a ElevenLabs usar estos datos para mejorar sus modelos. Puede conservar registros de las solicitudes según sus propios términos y su política de privacidad.</p>
+<p><strong>Anthropic.</strong> Sus términos comerciales no le permiten entrenar modelos con nuestro contenido. Elimina las entradas y respuestas en un plazo de 30 días, con excepciones como el contenido marcado por infringir su política de uso, que puede conservar hasta 2 años, y las obligaciones legales.</p>
+<p><strong>Noticias compartidas.</strong> Para no escribir dos veces el mismo resumen de noticias, guardamos las noticias de cada día junto con los temas y el área profesional para los que se prepararon. Estos resúmenes no llevan nombre ni identificador de cuenta, pueden mostrarse a otros usuarios de la app que hayan iniciado sesión y no se borran cuando eliminas tu cuenta. No pongas información personal en un tema.</p>
+<p>También podemos revelar datos cuando la ley lo exija. Actualizaremos esta política antes de empezar a usar otro proveedor de voz o de lenguaje.</p>
+<h2>Transferencias internacionales</h2>
+<p>Tus datos se guardan en Estados Unidos, vivas donde vivas. Cuando la ley exige una garantía para esa transferencia, nos apoyamos en los mecanismos que ofrecen nuestros proveedores, como las Cláusulas Contractuales Tipo de la Comisión Europea.</p>
+<h2>Cuánto tiempo los guardamos</h2>
+<p>Guardamos los datos de tu cuenta hasta que la eliminas. Al eliminarla, se borran de inmediato de nuestra base de datos activa y del sistema de inicio de sesión. Google puede tardar hasta 180 días en quitar los datos de inicio de sesión de sus copias de seguridad. Los registros de los servidores se guardan por un tiempo limitado. Nuestros proveedores conservan los datos de las solicitudes solo según sus propios términos, como se explica arriba.</p>
+<h2>Tus derechos y controles</h2>
+<p>En la app, en <strong>You → Privacy and data</strong>, puedes:</p>
+<ul>
+<li><strong>Descargar tus datos.</strong> Recibes un archivo con tu perfil, tus transcripciones, tus resultados y tus registros de uso. No incluye los registros de los servidores, las noticias compartidas ni la foto de perfil de Google; escríbenos si quieres saber sobre ellos.</li>
+<li><strong>Eliminar tu cuenta y tus datos.</strong> Es inmediato y no se puede deshacer.</li>
+</ul>
+<p>Si no puedes abrir la app, mira <a href="/aporia/support#delete-account">cómo eliminar tu cuenta</a>.</p>
+<p>También tienes derecho a corregir tus datos, a limitar su tratamiento u oponerte a él, y a retirar tu consentimiento. Retirarlo no afecta lo que ya se procesó. Aporia no puede ayudarte sin procesar tu voz, así que, para retirar tu consentimiento, elimina tu cuenta o escríbenos. Para cualquiera de estos derechos, escribe a <a href="mailto:privacy@resiliencely.com">privacy@resiliencely.com</a>. Respondemos en un plazo de 30 días, o antes si tu ley lo exige. También puedes presentar un reclamo ante tu autoridad de protección de datos.</p>
+<p>Aplicamos estos derechos a todas las personas, vivan donde vivan. Según dónde estés, tu ley local también puede garantizarlos, por ejemplo en México, Colombia, Argentina, Chile, Ecuador o California. No vendemos ni compartimos información personal en el sentido de la ley de California.</p>
+<h2>Menores</h2>
+<p>Aporia es para profesionales de 18 años o más. No recopilamos a sabiendas datos de personas menores. Si crees que lo hicimos, escribe a <a href="mailto:privacy@resiliencely.com">privacy@resiliencely.com</a> y los eliminaremos.</p>
+<h2>Seguridad</h2>
+<p>Los datos se cifran en tránsito y en reposo. Las reglas de nuestra base de datos permiten que solo tú leas los datos de tu cuenta desde la app, y accedemos a ellos solo para operar el servicio y darte soporte. Las claves de nuestros servicios de voz y de lenguaje nunca llegan a tu teléfono.</p>
+<h2>Cambios</h2>
+<p>Si cambiamos esta política de forma importante, te avisaremos en la app y te pediremos que la aceptes de nuevo antes de continuar.</p>
+</article>
+<article class="doc en" lang="en"><h1>Aporia privacy policy</h1><p class="draft">Draft of December 30, 2026. It is awaiting legal review and may change.</p>
+<p>Aporia is a voice coach. To coach your speaking, it has to hear you. This policy explains what we collect, why, who helps us process it, how long we keep it, and the control you have over it.</p>
+<h2>Who we are</h2>
+<p>Resiliencely, Inc., a Delaware corporation, 390 NE 191st St, Ste 17099, Miami, FL 33179, USA ("we", "us"), is the controller of your personal data. Contact: <a href="mailto:privacy@resiliencely.com">privacy@resiliencely.com</a>.</p>
+<h2>What we collect</h2>
+<ul>
+<li><strong>Account details.</strong> Your email address, your name, and which sign-in method you use (Apple, Google or email). If your sign-in provider shares no name, we make one from your email address. Google may also share your profile photo with our sign-in system.</li>
+<li><strong>Your voice, while you speak.</strong> When you tap the microphone, audio goes from your phone to a speech service to be turned into text. <strong>Aporia does not store recordings.</strong> We don't keep your audio on our servers or on your phone.</li>
+<li><strong>Transcripts.</strong> The text of what you said in calibration, sessions and briefings.</li>
+<li><strong>Your work profile.</strong> Your role, field, level, region, the people you speak to and your goal, as you tell us, and the practice scenarios written for you from it.</li>
+<li><strong>Coaching results.</strong> Scores, your baseline, phrases you lean on, words you hesitate on, recurring grammar errors, vocabulary you use, session summaries, and your voice profile: how your tone and rhetorical habits in Spanish compare with your English, as scores and short notes, not audio.</li>
+<li><strong>Imported meetings, if you choose to import them.</strong> You pick which speaker is you, and only that speaker's lines leave your phone. Email addresses, links and long numbers, such as most phone numbers, are removed on the device first. Names, company names and short numbers are not removed. Your lines are analyzed like your session answers. We keep the results: scores, short written notes, a coaching hint, the number of meetings and minutes, and a fingerprint that lets us notice when the same meeting is imported twice. We don't keep the transcript. Only import transcripts you have the right to use, and remove confidential information first.</li>
+<li><strong>Preferences.</strong> Your coaching style, your topics and the news stories you have heard. Your account also holds settings for the speech and coaching services and for a monthly limit.</li>
+<li><strong>Your consent.</strong> Which version of our terms and this policy you accepted, and when.</li>
+<li><strong>Your plan.</strong> Which plan you're on. If you buy a paid plan, the App Store or Google Play handles the payment, and we never receive your card details.</li>
+<li><strong>Usage and cost records.</strong> How much each feature cost to run for your account each month, so that we can apply your monthly allowance.</li>
+<li><strong>Technical logs.</strong> Our servers log requests, such as the time, the function called, your account ID and errors, to keep the service running and secure.</li>
+</ul>
+<p>We do not collect your location or contacts, and we don't use advertising trackers.</p>
+<h2>Why we use it, and our legal basis</h2>
+<div class="scroll"><table>
+<thead>
+<tr class="header">
+<th>Purpose</th>
+<th>Legal basis</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Provide the coaching you asked for: transcribe, analyze, give feedback, track progress</td>
+<td>Performance of our contract with you</td>
+</tr>
+<tr class="even">
+<td>Process your voice and transcripts</td>
+<td>Your explicit consent, given before your first recording</td>
+</tr>
+<tr class="odd">
+<td>Keep the service secure, prevent abuse, apply the monthly allowance</td>
+<td>Our legitimate interests</td>
+</tr>
+<tr class="even">
+<td>Meet legal obligations</td>
+<td>Legal obligation</td>
+</tr>
+</tbody>
+</table></div>
+<p>We do not use your voice to identify you, and we do not sell your data or use it for advertising.</p>
+<h2>Who receives it</h2>
+<div class="scroll"><table>
+<thead>
+<tr class="header">
+<th>Provider</th>
+<th>What they receive</th>
+<th>Why</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Google Firebase</td>
+<td>Account details and everything we store</td>
+<td>Sign-in, storage and hosting, in the United States</td>
+</tr>
+<tr class="even">
+<td>ElevenLabs</td>
+<td>Your audio while you speak, your phone's IP address, and the text that is read aloud, which can include your own corrected sentences</td>
+<td>Speech to text, and the coach's voice</td>
+</tr>
+<tr class="odd">
+<td>Anthropic (Claude)</td>
+<td>Your transcripts and coaching context, as text</td>
+<td>Analysis and coaching feedback</td>
+</tr>
+<tr class="even">
+<td>Apple or Google, through your phone's own speech recognition</td>
+<td>Your audio, when ElevenLabs is unavailable or your monthly allowance is used up. Your phone may process it on the device or send it to them</td>
+<td>Speech to text</td>
+</tr>
+<tr class="odd">
+<td>Google News</td>
+<td>The text of the topics you choose, without your name or account ID</td>
+<td>Finding stories for your briefing</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>ElevenLabs.</strong> We have turned off the setting that lets ElevenLabs use this data to improve its models. It may keep request logs under its own terms and privacy policy.</p>
+<p><strong>Anthropic.</strong> Its commercial terms don't allow it to train models on our content. It deletes inputs and outputs within 30 days, with exceptions such as content flagged for breaking its usage policy, which it may keep for up to 2 years, and legal obligations.</p>
+<p><strong>Shared news briefings.</strong> To avoid writing the same briefing twice, we save each day's stories with the topics and professional field they were made for. These saved briefings carry no name or account ID, other signed-in users of the app can be served them, and they are not erased when you delete your account. Don't put personal information in a topic.</p>
+<p>We may also disclose data where the law requires it. We will update this policy before we start using another speech or language provider.</p>
+<h2>International transfers</h2>
+<p>Your data is stored in the United States, wherever you live. Where the law requires a safeguard for that transfer, we rely on the mechanisms our providers offer, such as the European Commission's Standard Contractual Clauses.</p>
+<h2>How long we keep it</h2>
+<p>We keep your account data until you delete your account. Deleting your account erases it from our live database and sign-in system right away. Google can take up to 180 days to remove sign-in data from its backups. Server logs are kept for a limited time. Our providers keep request data only as their own terms allow, as described above.</p>
+<h2>Your rights and controls</h2>
+<p>In the app, under <strong>You → Privacy and data</strong>, you can:</p>
+<ul>
+<li><strong>Download your data.</strong> You get a file with your profile, transcripts, results and usage records. It doesn't include server logs, shared briefings or a Google profile photo; write to us if you want to know about those.</li>
+<li><strong>Delete your account and data.</strong> This is immediate and can't be undone.</li>
+</ul>
+<p>If you can't open the app, see <a href="/aporia/support#delete-account">how to delete your account</a>.</p>
+<p>You also have the right to correct your data, to restrict or object to processing, and to withdraw your consent. Withdrawing doesn't affect what was processed before. Aporia can't coach you without processing your voice, so to withdraw your consent, delete your account or write to us. Email <a href="mailto:privacy@resiliencely.com">privacy@resiliencely.com</a> for any of these. We answer within 30 days, or sooner where your law requires it. You may also complain to your data protection authority.</p>
+<p>We apply these rights to everyone, wherever you live. Depending on where you are, your local law may also guarantee them, for example in Mexico, Colombia, Argentina, Chile, Ecuador or California. We do not sell or share personal information as California law defines it.</p>
+<h2>Children</h2>
+<p>Aporia is for professionals aged 18 and over. We don't knowingly collect data from anyone younger. If you believe we have, email <a href="mailto:privacy@resiliencely.com">privacy@resiliencely.com</a> and we'll delete it.</p>
+<h2>Security</h2>
+<p>Data is encrypted in transit and at rest. Our database rules let only you read your account's data through the app, and we access it only to run and support the service. The keys to our speech and language services never reach your phone.</p>
+<h2>Changes</h2>
+<p>If we change this policy in a way that matters, we'll tell you in the app and ask you to agree again before you continue.</p>
+</article>
+</main>
+<footer>
+  <span>© 2026 bcrra · <span class="es">fundado por Galo Becerra</span><span class="en">founded by Galo Becerra</span></span>
+  <span><span class="es">Aporia es un producto de Resiliencely, Inc.</span><span class="en">Aporia is a product of Resiliencely, Inc.</span></span>
+</footer>
+<script>
+(() => {
+  const root = document.documentElement, es = document.getElementById('b-es'), en = document.getElementById('b-en');
+  const goTo = id => { const el = id && document.querySelector(`.${root.lang} [data-anchor="${id}"]`); if (el) el.scrollIntoView(); };
+  const setL = l => {
+    root.lang = l;
+    es.setAttribute('aria-pressed', l === 'es');
+    en.setAttribute('aria-pressed', l === 'en');
+    document.title = document.body.getAttribute('data-title-' + l);
+    // keep the chosen language from one Aporia page to the next
+    document.querySelectorAll('a[href^="/aporia"]').forEach(a => {
+      const u = new URL(a.getAttribute('href'), location.origin);
+      u.searchParams.set('lang', l);
+      a.setAttribute('href', u.pathname + u.search + u.hash);
+    });
+  };
+  const asked = new URLSearchParams(location.search).get('lang');
+  setL(asked === 'es' || asked === 'en' ? asked : /^es/i.test(navigator.language || 'es') ? 'es' : 'en');
+  es.addEventListener('click', () => setL('es'));
+  en.addEventListener('click', () => setL('en'));
+  document.querySelectorAll('a[href^="#"]').forEach(a => a.addEventListener('click', () => goTo(a.hash.slice(1))));
+  goTo(location.hash.slice(1));
+})();
+</script>
+</body>
+</html>
