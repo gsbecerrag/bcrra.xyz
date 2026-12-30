@@ -68,6 +68,11 @@ html{scroll-padding-top:128px}
 thead{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
 tr{display:block;border-bottom:1px solid var(--line);padding:12px 0}td{display:block;border:0;padding:2px 0}td:first-child{font-weight:500}
 }
+.n{color:var(--clay);margin-right:.2em}
+.toc{margin-top:32px;padding:20px 24px;border:1px solid var(--line);border-radius:18px;background:var(--card)}
+.toc p{margin:0;font-weight:500;color:var(--ink)}.toc ol{margin-top:8px;columns:2;column-gap:32px;font-size:15px}.toc li{margin:0;padding:4px 0;break-inside:avoid}
+@media(max-width:600px){.toc ol{columns:1}.toc li{padding:7px 0}}
+@media print{body{background:none;font-size:11pt}.top,footer,.toc,.jump{display:none}main{padding:0;max-width:none}.doc{max-width:none}h2,h3{break-after:avoid}tr,li{break-inside:avoid}}
 </style>
 </head>
 <body data-title-es="Aporia: English Voice Coach" data-title-en="Aporia: English Voice Coach">
@@ -143,6 +148,7 @@ tr{display:block;border-bottom:1px solid var(--line);padding:12px 0}td{display:b
   es.addEventListener('click', () => setL('es'));
   en.addEventListener('click', () => setL('en'));
   document.querySelectorAll('a[href^="#"]').forEach(a => a.addEventListener('click', () => goTo(a.hash.slice(1))));
+  addEventListener('hashchange', () => goTo(location.hash.slice(1)));
   goTo(location.hash.slice(1));
 })();
 </script>
